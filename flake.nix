@@ -2,7 +2,7 @@
   description = "OpenSSH 10.6p2 patched with ssh-mldsa87-p384 and ssh-mldsa87-p384-cert (draft-ietf-sshm-composite-sigs-01)";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs =

@@ -21,7 +21,7 @@ Implements:
 ```nix
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     openssh-mldsa87-p384.url = "github:<owner>/openssh-mldsa87-p384";
   };
 
